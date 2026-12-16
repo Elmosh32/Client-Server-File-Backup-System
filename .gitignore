@@ -1,0 +1,26 @@
+
+# Build outputs
+**/build/
+**/*.o
+**/*.obj
+**/*.exe
+
+# Runtime data
+project/server/backup_storage/
+project/client/client_id.info
+project/client/restored_*
+project/client/tmp/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local IDE files
+.vscode/launch.json
+.vscode/.browse.VC.db*
+.vscode/ipch/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
